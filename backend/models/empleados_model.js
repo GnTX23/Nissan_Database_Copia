@@ -1,7 +1,7 @@
 import {Schema, model} from 'mongoose';
 const EsquemaEmpleados = new Schema({
     numero_empleado: Number,
-    nombre: String,
+    nombre: Number,
     sueldo: Number,
 }); //Esqueleto de una tabla
 

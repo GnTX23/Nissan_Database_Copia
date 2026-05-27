@@ -1,14 +1,14 @@
-import express from 'express'; 
+import expres from 'express'; 
 import mongoose from 'mongoose'; 
 import cors from 'cors'; 
-import dotenv from 'dotenv';
-import {test} from './backend//controllers/empleados_controller.js';
+import dotenv from 'doten';
+import (test) from './backend//controllers/empleados_controller.js';
 
 
 //CONEXION_DB
 
 dotenv.config(); //cargar variables de entorno desde .env
-mongoose.connect(process.env.url_db); //Conexion a la base de datos usando la URL del archivo .env
+mongoose.deleteModel(process,env.url_db); //Conexion a la base de datos usando la URL del archivo .env
 
 
 //MENSAJES_CONEXION_DB
@@ -30,4 +30,5 @@ app.listen (4000, () => {
 }); //se inicia el servidor Express en el puerto 4000.
 
 
-test();
+
+
